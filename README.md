@@ -53,7 +53,7 @@ A web-based movie theater management and ticket booking application built using 
 ### 🌐 Connect With Me
 
 - GitHub: [@sana-codez](https://github.com/sana-codez)
-- LinkedIn: [Connect with me](linkedin.com/in/sana-badager)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/sana-badager)
 
 ---
 
